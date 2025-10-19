@@ -1,0 +1,12 @@
+{
+  "name": "employee-directory",
+  "version": "1.0.0",
+  "description": "Simple Employee Directory App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
